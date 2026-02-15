@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AgendaCS_App</string>
+
+    <string-array name="opciones_clientes">
+        <item>Seleccione un cliente...</item>
+        <item>SENA - Centro Minero</item>
+        <item>Hospital Regional</item>
+        <item>Alcaldía Municipal</item>
+        <item>Empresa de Energía</item>
+    </string-array>
+
+    <string-array name="opciones_zonas">
+        <item>Seleccione zona...</item>
+        <item>Zona Norte</item>
+        <item>Zona Sur</item>
+        <item>Zona Oriente</item>
+        <item>Zona Occidente</item>
+    </string-array>
+
+    <string-array name="opciones_tecnicos">
+        <item>Asignar técnico...</item>
+        <item>Juan Pérez</item>
+        <item>María García</item>
+        <item>Carlos Ruiz</item>
+    </string-array>
+</resources>
